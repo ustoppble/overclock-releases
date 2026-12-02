@@ -3,7 +3,7 @@
     {
       "id": "2026-12-01-versao-1-6-0-41",
       "level": "info",
-      "text": "A 1.6.0.41 saiu como versão de teste: chega para quem ligou Receber pré-releases em Configurações › Atualizações. Traz o ajudante que conta o resultado e avisa que vai esperar na mesma frase entrega; continuar com quem entregou o resultado; gravar o relatório pedido no ajudante de leitura e abrir um ajudante com o modelo de reserva da IA escolhida. Sai nas 6 plataformas. A estável segue a 1.5.0.7.",
+      "text": "Ajudante que abria em dobro, demorava 108 segundos ou parava sem entregar: a versão 41 da linha 1.6.0 (pré-release) traz 16 consertos nisso.\nLigue \"Receber pré-releases\" em Configurações › Atualizações e privacidade e peça 5 ajudantes de uma vez.\nConte pelo botão de relatar quanto tempo levou.",
       "link": "https://docs.overclock.sh/",
       "linkLabel": "Ver o que testar"
     },
