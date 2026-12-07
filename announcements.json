@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "2026-12-07-versao-1-6-0-69",
+      "level": "info",
+      "text": "Overclock 1.6.0.69 saiu como pré-release\n\n• O terminal do Claude não para mais na pergunta de confiança antes de começar\n• Você escolhe se a tarefa de um terminal novo vai direto ou por arquivo privado\n\nPara receber, ligue \"Receber versões de teste antes\" em Configurações › Atualizações e privacidade.\nVeja o que mudou: https://docs.overclock.sh/pre-release/1.6.0.69/",
+      "link": "https://docs.overclock.sh/pre-release/1.6.0.69/",
+      "linkLabel": "Ver o que mudou"
+    },
+    {
       "id": "2026-12-07-versao-1-6-0-67",
       "level": "info",
       "text": "🚀 *Overclock 1.6.0.67 (pré-release)*\n\nUma atualização pequena por cima da 1.6.0.66:\n• No terminal estreito, a hora da espera e o selo do piloto aparecem lado a lado, sem um cobrir o outro.\n• Bibliotecas internas atualizadas com as correções de segurança mais recentes.\n\n📋 *O que mudou:*\nhttps://docs.overclock.sh/pre-release/1.6.0.67/\n\n📲 *Como receber*\nAbra *Configurações › Atualizações e privacidade* e ligue \"Receber pré-releases\".",
