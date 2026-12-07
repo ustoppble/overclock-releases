@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "2026-12-07-versao-1-6-0-67",
+      "level": "info",
+      "text": "🚀 *Overclock 1.6.0.67 (pré-release)*\n\nUma atualização pequena por cima da 1.6.0.66:\n• No terminal estreito, a hora da espera e o selo do piloto aparecem lado a lado, sem um cobrir o outro.\n• Bibliotecas internas atualizadas com as correções de segurança mais recentes.\n\n📋 *O que mudou:*\nhttps://docs.overclock.sh/pre-release/1.6.0.67/\n\n📲 *Como receber*\nAbra *Configurações › Atualizações e privacidade* e ligue \"Receber pré-releases\".",
+      "link": "https://docs.overclock.sh/pre-release/1.6.0.67/",
+      "linkLabel": "Ver o que mudou"
+    },
+    {
       "id": "2026-12-01-versao-1-6-0-41",
       "level": "info",
       "text": "Ajudante que abria em dobro, demorava 108 segundos ou parava sem entregar: a versão 41 da linha 1.6.0 (pré-release) traz 16 consertos nisso.\nLigue \"Receber pré-releases\" em Configurações › Atualizações e privacidade e peça 5 ajudantes de uma vez.\nConte pelo botão de relatar quanto tempo levou.",
